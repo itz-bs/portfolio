@@ -1,0 +1,243 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bhavani Sankar M | Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    body {
+      background: #f5f7fb;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0f172a, #1e3a8a);
+      color: #fff;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #c7d2fe;
+    }
+
+    .links a {
+      display: inline-block;
+      margin: 10px 8px 0;
+      padding: 8px 14px;
+      background: #38bdf8;
+      color: #020617;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .links a:hover {
+      background: #0ea5e9;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 50px 20px;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+      color: #0f172a;
+      border-bottom: 3px solid #38bdf8;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      margin-bottom: 25px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.06);
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    ul li {
+      margin-bottom: 8px;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #0369a1;
+      padding: 8px 14px;
+      margin: 6px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    footer {
+      background: #020617;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 25px;
+      margin-top: 40px;
+    }
+
+    footer p {
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+  <h1>Bhavani Sankar M</h1>
+  <p>Electronics & Communication Engineering Student | IoT & Embedded Systems</p>
+
+  <div class="links">
+    <a href="https://www.linkedin.com/in/bhavani-sankar-m-kdys-lkjfiytrstrsuhihoug" target="_blank">LinkedIn</a>
+    <a href="https://github.com/bhavanisankar" target="_blank">GitHub</a>
+    <a href="resume.pdf" target="_blank">Resume</a>
+  </div>
+</header>
+
+<!-- ===== ABOUT ===== -->
+<section>
+  <h2>About Me</h2>
+  <div class="card">
+    <p>
+      I am an Electronics and Communication Engineering student with strong interest
+      in IoT, embedded systems, and real-time monitoring solutions.
+      I have hands-on experience with ESP32, sensor integration, MQTT,
+      and web-based dashboards. I am actively seeking internships
+      and entry-level opportunities to apply my technical skills and grow professionally.
+    </p>
+  </div>
+</section>
+
+<!-- ===== EDUCATION ===== -->
+<section>
+  <h2>Education</h2>
+
+  <div class="card">
+    <h3>B.E – Electronics and Communication Engineering</h3>
+    <p>Rajalakshmi Institute of Technology, Chennai</p>
+    <p><strong>CGPA:</strong> 8.16 &nbsp; | &nbsp; 2024 – 2028</p>
+  </div>
+
+  <div class="card">
+    <h3>HSC – Bio Maths</h3>
+    <p>P.A.C.M Higher Secondary School</p>
+    <p><strong>Percentage:</strong> 92.67% &nbsp; | &nbsp; TNEA Cutoff: 190.5</p>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section>
+  <h2>Technical Skills</h2>
+  <div class="card skills">
+    <span>ESP32</span>
+    <span>Arduino</span>
+    <span>IoT</span>
+    <span>MQTT</span>
+    <span>BLE</span>
+    <span>OTA</span>
+    <span>Sensors</span>
+    <span>Blynk</span>
+    <span>Python</span>
+    <span>Java</span>
+    <span>SQL</span>
+    <span>Git</span>
+    <span>VS Code</span>
+    <span>Tinkercad</span>
+    <span>Wokwi</span>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section>
+  <h2>Projects</h2>
+
+  <div class="card">
+    <h3>Emergency Event Detection & Monitoring System</h3>
+    <ul>
+      <li>ESP32-based system using gas, flame, and temperature sensors</li>
+      <li>Real-time monitoring with Wi-Fi and web dashboard alerts</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>HealthLink – Healthcare Management Platform</h3>
+    <ul>
+      <li>Web-based healthcare data management platform</li>
+      <li>Improved accessibility and efficiency of medical records</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Smart Irrigation Monitoring System</h3>
+    <ul>
+      <li>Automated irrigation using soil moisture sensors</li>
+      <li>Reduced water wastage through smart control logic</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== EXPERIENCE ===== -->
+<section>
+  <h2>Experience</h2>
+
+  <div class="card">
+    <h3>IoT & Embedded Systems Intern – Mars Exploration</h3>
+    <p><em>Jan 2026 – Feb 2026</em></p>
+    <ul>
+      <li>Developed ESP32 and Arduino-based IoT systems</li>
+      <li>Worked with MQTT, BLE, OTA updates, and sensor integration</li>
+      <li>Used Tinkercad and Wokwi for simulation and testing</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section>
+  <h2>Contact</h2>
+  <div class="card">
+    <p><strong>Email:</strong> sankarbhavani486@gmail.com</p>
+    <p><strong>Phone:</strong> +91 9790896599</p>
+    <p><strong>Location:</strong> Chennai, Tamil Nadu, India</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Bhavani Sankar M | Portfolio</p>
+</footer>
+
+</body>
+</html>
